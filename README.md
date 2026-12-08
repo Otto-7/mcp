@@ -24,20 +24,24 @@ source .venv/bin/activate
 
 # Установка зависимостей
 pip install fastmcp
-
-# Запуск сервера через терминал 
-python server.py --sarif data/input/имя_файла.sarif
-# Тестовый файл
-python server.py --sarif data/input/zlib-git-master-09a1572.sarif
 ```
-## Подключение к LLM
+## Подключение к LLM в Windows
+```bash
+# Регистрация сервера и добавление файла
+codex mcp add security-audit -- <ПУТЬ_К_ПРОЕКТУ>\.venv\Scripts\python.exe <ПУТЬ_К_ПРОЕКТУ>\src\mcp_sarif_analyzer\server.py --sarif <ПУТЬ_К_ПРОЕКТУ>\data\input\ВАШ_ФАЙЛ.sarif
+# Запуск
+codex
+# Проверить, что нейросеть видит сервер
+/mcp
+# Вставить промт
+```
+
+## Подключение к LLM в Linux
 ```bash
 # Путь
 pwd [home/user/mcp]
 # Регистрация сервера
-codex mcp add [NAME MCP] -- /[home/user/mcp]/.venv/bin/python /home/user/mcp/Server.py --sarif /home/user/mcp/data/input/zlib-git-master-09a1572.sarif
-# Проверка регистрации
-codex mcp list
+codex mcp add security-audit -- <ПУТЬ_К_ПРОЕКТУ>/.venv/bin/python <ПУТЬ_К_ПРОЕКТУ>/src/mcp_sarif_analyzer/server.py --sarif <ПУТЬ_К_ПРОЕКТУ>/data/input/ВАШ_ФАЙЛ.sarif
 # Запуск
 codex
 # Проверить, что нейросеть видит сервер
