@@ -1,0 +1,4548 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "informationUri": "https://svacer.ispras.ru/mediawiki",
+          "name": "Svacer",
+          "rules": [
+            {
+              "id": "SvEng.CXX.DEREF_OF_NULL.RET.STAT/SvEng.ND.21",
+              "name": "DEREF_OF_NULL.RET.STAT",
+              "shortDescription": {
+                "text": "DEREF_OF_NULL.RET.STAT"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product dereferences a pointer that it expects to be valid but is NULL.",
+                    "name": "476"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.ND.21",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Major",
+                "svacer_checker_id": "DEREF_OF_NULL.RET.STAT",
+                "tool": "SvEng",
+                "warnClass": "DEREF_OF_NULL.RET.STAT"
+              }
+            },
+            {
+              "id": "CSA.CXX.INTEGER_OVERFLOW/CSA.INTEGER_OVERFLOW.2",
+              "name": "INTEGER_OVERFLOW",
+              "shortDescription": {
+                "text": "INTEGER_OVERFLOW"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product reads data past the end, or before the beginning, of the intended buffer.",
+                    "name": "125"
+                  },
+                  {
+                    "description": "The product performs a calculation that can\n         produce an integer overflow or wraparound when the logic\n         assumes that the resulting value will always be larger than\n         the original value. This occurs when an integer value is\n         incremented to a value that is too large to store in the\n         associated representation. When this occurs, the value may\n         become a very small or negative number.",
+                    "name": "190"
+                  },
+                  {
+                    "description": "The product subtracts one value from another, such that the result is less than the minimum allowable integer value, which produces a value that is not equal to the correct result.",
+                    "name": "191"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "CSA.INTEGER_OVERFLOW.2",
+                "origin": "builtin",
+                "reliability": "Unknown",
+                "severity": "Major",
+                "svacer_checker_id": "INTEGER_OVERFLOW",
+                "tool": "CSA",
+                "warnClass": "INTEGER_OVERFLOW"
+              }
+            },
+            {
+              "id": "CSA.CXX.INVARIANT_RESULT/CSA.INVARIANT_RESULT.1",
+              "name": "INVARIANT_RESULT",
+              "shortDescription": {
+                "text": "INVARIANT_RESULT"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product accidentally uses the wrong operator, which changes the logic in security-relevant ways.",
+                    "name": "480"
+                  },
+                  {
+                    "description": "The product uses an expression in which operator precedence causes incorrect logic to be used.",
+                    "name": "783"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "CSA.INVARIANT_RESULT.1",
+                "origin": "builtin",
+                "reliability": "Average",
+                "severity": "Major",
+                "svacer_checker_id": "INVARIANT_RESULT",
+                "tool": "CSA",
+                "warnClass": "INVARIANT_RESULT"
+              }
+            },
+            {
+              "id": "SvEng.CXX.MEMORY_LEAK.EX/SvEng.ML.19",
+              "name": "MEMORY_LEAK.EX",
+              "shortDescription": {
+                "text": "MEMORY_LEAK.EX"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product does not sufficiently track and release allocated memory after it has been used, which slowly consumes remaining memory.",
+                    "name": "401"
+                  },
+                  {
+                    "description": "The product does not release or incorrectly releases a resource before it is made available for re-use.",
+                    "name": "404"
+                  },
+                  {
+                    "description": "The product does not release a file descriptor or handle after its effective lifetime has ended, i.e., after the file descriptor/handle is no longer needed.",
+                    "name": "775"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.ML.19",
+                "origin": "builtin",
+                "reliability": "Average",
+                "severity": "Major",
+                "svacer_checker_id": "MEMORY_LEAK.EX",
+                "tool": "SvEng",
+                "warnClass": "MEMORY_LEAK.EX"
+              }
+            },
+            {
+              "id": "SvEng.CXX.NONTERMINATED_STRING/SvEng.NTS.71",
+              "name": "NONTERMINATED_STRING",
+              "shortDescription": {
+                "text": "NONTERMINATED_STRING"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product copies an input buffer to an output buffer without verifying that the size of the input buffer is less than the size of the output buffer, leading to a buffer overflow.",
+                    "name": "120"
+                  },
+                  {
+                    "description": "The product does not terminate or incorrectly terminates a string or array with a null character or equivalent terminator.",
+                    "name": "170"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.NTS.71",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Critical",
+                "svacer_checker_id": "NONTERMINATED_STRING",
+                "tool": "SvEng",
+                "warnClass": "NONTERMINATED_STRING"
+              }
+            },
+            {
+              "id": "SvEng.CXX.NONTERMINATED_STRING.STYLE/SvEng.NTS.57",
+              "name": "NONTERMINATED_STRING.STYLE",
+              "shortDescription": {
+                "text": "NONTERMINATED_STRING.STYLE"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product copies an input buffer to an output buffer without verifying that the size of the input buffer is less than the size of the output buffer, leading to a buffer overflow.",
+                    "name": "120"
+                  },
+                  {
+                    "description": "The product does not terminate or incorrectly terminates a string or array with a null character or equivalent terminator.",
+                    "name": "170"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.NTS.57",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Critical",
+                "svacer_checker_id": "NONTERMINATED_STRING.STYLE",
+                "tool": "SvEng",
+                "warnClass": "NONTERMINATED_STRING.STYLE"
+              }
+            },
+            {
+              "id": "SvEng.CXX.OVERFLOW_AFTER_CHECK.EX/SvEng.BO.3",
+              "name": "OVERFLOW_AFTER_CHECK.EX",
+              "shortDescription": {
+                "text": "OVERFLOW_AFTER_CHECK.EX"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product performs operations on a memory buffer, but it reads from or writes to a memory location outside the buffer's intended boundary. This may result in read or write operations on unexpected memory locations that could be linked to other variables, data structures, or internal program data.",
+                    "name": "119"
+                  },
+                  {
+                    "description": "A stack-based buffer overflow condition is a condition where the buffer being overwritten is allocated on the stack (i.e., is a local variable or, rarely, a parameter to a function).",
+                    "name": "121"
+                  },
+                  {
+                    "description": "The product writes to a buffer using an index or pointer that references a memory location prior to the beginning of the buffer.",
+                    "name": "124"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.BO.3",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Critical",
+                "svacer_checker_id": "OVERFLOW_AFTER_CHECK.EX",
+                "tool": "SvEng",
+                "warnClass": "OVERFLOW_AFTER_CHECK.EX"
+              }
+            },
+            {
+              "id": "SvEng.CXX.PROC_USE.VULNERABLE/SvEng.L.1",
+              "name": "PROC_USE.VULNERABLE",
+              "shortDescription": {
+                "text": "PROC_USE.VULNERABLE"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product calls a function that can never be guaranteed to work safely.",
+                    "name": "242"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.L.1",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Minor",
+                "svacer_checker_id": "PROC_USE.VULNERABLE",
+                "tool": "SvEng",
+                "warnClass": "PROC_USE.VULNERABLE"
+              }
+            },
+            {
+              "id": "SvEng.CXX.PROC_USE.VULNERABLE.GETENV/SvEng.L.1",
+              "name": "PROC_USE.VULNERABLE.GETENV",
+              "shortDescription": {
+                "text": "PROC_USE.VULNERABLE.GETENV"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product calls a function that can never be guaranteed to work safely.",
+                    "name": "242"
+                  },
+                  {
+                    "description": "Creating and using insecure temporary files can leave application and system data vulnerable to attack.",
+                    "name": "377"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.L.1",
+                "origin": "builtin",
+                "reliability": "Unknown",
+                "severity": "Minor",
+                "svacer_checker_id": "PROC_USE.VULNERABLE.GETENV",
+                "tool": "SvEng",
+                "warnClass": "PROC_USE.VULNERABLE.GETENV"
+              }
+            },
+            {
+              "id": "SvEng.CXX.PROC_USE.VULNERABLE.SSCANF/SvEng.L.1",
+              "name": "PROC_USE.VULNERABLE.SSCANF",
+              "shortDescription": {
+                "text": "PROC_USE.VULNERABLE.SSCANF"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product calls a function that can never be guaranteed to work safely.",
+                    "name": "242"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.L.1",
+                "origin": "builtin",
+                "reliability": "VeryHigh",
+                "severity": "Major",
+                "svacer_checker_id": "PROC_USE.VULNERABLE.SSCANF",
+                "tool": "SvEng",
+                "warnClass": "PROC_USE.VULNERABLE.SSCANF"
+              }
+            },
+            {
+              "id": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+              "name": "UNCHECKED_FUNC_RES.LIB.STRICT",
+              "shortDescription": {
+                "text": "UNCHECKED_FUNC_RES.LIB.STRICT"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product does not check the return value from a method or function, which can prevent it from detecting unexpected states and conditions.",
+                    "name": "252"
+                  },
+                  {
+                    "description": "The product does not check or incorrectly checks for unusual or exceptional conditions that are not expected to occur frequently during day to day operation of the product.",
+                    "name": "754"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.UNC.16",
+                "origin": "builtin",
+                "reliability": "VeryHigh",
+                "severity": "Minor",
+                "svacer_checker_id": "UNCHECKED_FUNC_RES.LIB.STRICT",
+                "tool": "SvEng",
+                "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+              }
+            },
+            {
+              "id": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.19",
+              "name": "UNCHECKED_FUNC_RES.LIB.STRICT",
+              "shortDescription": {
+                "text": "UNCHECKED_FUNC_RES.LIB.STRICT"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product does not check the return value from a method or function, which can prevent it from detecting unexpected states and conditions.",
+                    "name": "252"
+                  },
+                  {
+                    "description": "The product does not check or incorrectly checks for unusual or exceptional conditions that are not expected to occur frequently during day to day operation of the product.",
+                    "name": "754"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.UNC.19",
+                "origin": "builtin",
+                "reliability": "VeryHigh",
+                "severity": "Minor",
+                "svacer_checker_id": "UNCHECKED_FUNC_RES.LIB.STRICT",
+                "tool": "SvEng",
+                "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+              }
+            },
+            {
+              "id": "SvEng.CXX.UNCHECKED_FUNC_RES.STAT/SvEng.UNC.20",
+              "name": "UNCHECKED_FUNC_RES.STAT",
+              "shortDescription": {
+                "text": "UNCHECKED_FUNC_RES.STAT"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product does not check the return value from a method or function, which can prevent it from detecting unexpected states and conditions.",
+                    "name": "252"
+                  },
+                  {
+                    "description": "The product does not check or incorrectly checks for unusual or exceptional conditions that are not expected to occur frequently during day to day operation of the product.",
+                    "name": "754"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.UNC.20",
+                "origin": "builtin",
+                "reliability": "High",
+                "severity": "Normal",
+                "svacer_checker_id": "UNCHECKED_FUNC_RES.STAT",
+                "tool": "SvEng",
+                "warnClass": "UNCHECKED_FUNC_RES.STAT"
+              }
+            },
+            {
+              "id": "SvEng.CXX.UNREACHABLE_CODE/SvEng.UNR.7",
+              "name": "UNREACHABLE_CODE",
+              "shortDescription": {
+                "text": "UNREACHABLE_CODE"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product contains dead code, which can never be executed.",
+                    "name": "561"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.UNR.7",
+                "origin": "builtin",
+                "reliability": "Average",
+                "severity": "Normal",
+                "svacer_checker_id": "UNREACHABLE_CODE",
+                "tool": "SvEng",
+                "warnClass": "UNREACHABLE_CODE"
+              }
+            },
+            {
+              "id": "SvEng.CXX.UNREACHABLE_CODE.ENUM/SvEng.UNR.7",
+              "name": "UNREACHABLE_CODE.ENUM",
+              "shortDescription": {
+                "text": "UNREACHABLE_CODE.ENUM"
+              },
+              "properties": {
+                "lang": "CXX",
+                "mtid": "SvEng.UNR.7",
+                "origin": "builtin",
+                "reliability": "Unknown",
+                "severity": "Normal",
+                "svacer_checker_id": "UNREACHABLE_CODE.ENUM",
+                "tool": "SvEng",
+                "warnClass": "UNREACHABLE_CODE.ENUM"
+              }
+            },
+            {
+              "id": "SvEng.CXX.VARIABLE_IS_NOT_ARRAY/SvEng.BO.44",
+              "name": "VARIABLE_IS_NOT_ARRAY",
+              "shortDescription": {
+                "text": "VARIABLE_IS_NOT_ARRAY"
+              },
+              "properties": {
+                "cwe": [
+                  {
+                    "description": "The product performs operations on a memory buffer, but it reads from or writes to a memory location outside the buffer's intended boundary. This may result in read or write operations on unexpected memory locations that could be linked to other variables, data structures, or internal program data.",
+                    "name": "119"
+                  },
+                  {
+                    "description": "The product makes invalid assumptions about how protocol data or memory is organized at a lower level, resulting in unintended program behavior.",
+                    "name": "188"
+                  }
+                ],
+                "lang": "CXX",
+                "mtid": "SvEng.BO.44",
+                "origin": "builtin",
+                "reliability": "Average",
+                "severity": "Major",
+                "svacer_checker_id": "VARIABLE_IS_NOT_ARRAY",
+                "tool": "SvEng",
+                "warnClass": "VARIABLE_IS_NOT_ARRAY"
+              }
+            }
+          ],
+          "version": "11-2-0.2025-07-22@04:47:28.f1247f21"
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-builtin.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-elf.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-file.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-index.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-list.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/libkmod/libkmod-module.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/shared/util.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/tools/depmod.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/tools/modinfo.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/tools/modprobe.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/tools/rmmod.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        },
+        {
+          "location": {
+            "uri": "/.build/tools/static-nodes.c"
+          },
+          "length": 0,
+          "contents": {
+            "text": ""
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "SvEng.CXX.DEREF_OF_NULL.RET.STAT/SvEng.ND.21",
+          "ruleIndex": 0,
+          "kind": "notApplicable",
+          "level": "warning",
+          "message": {
+            "text": "Return value of a function 'kmod_module_get_path' is dereferenced at depmod.c:1107 without checking for NULL, but it is usually checked for this function (4/5)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 1107,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "depmod_module_add",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "w1zPyAVlfyvHzKvW31WSxg"
+          },
+          "partialFingerprints": {
+            "details": "ef5b26ee6991e68c142050efc7c97d33307b286b"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "dereference"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1107,
+                            "startColumn": 14
+                          }
+                        },
+                        "message": {
+                          "text": "Dereference"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1107,
+                            "startColumn": 21
+                          }
+                        },
+                        "message": {
+                          "text": "kmod_module_get_path"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "dereference"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1741,
+                            "startColumn": 22
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example: kmod_module_get_path"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1744,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "Check for NULL"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 698,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example: kmod_module_get_path"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 699,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Check for NULL"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 595,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example: kmod_module_get_path"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 597,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Check for NULL"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modinfo.c"
+                          },
+                          "region": {
+                            "startLine": 162,
+                            "startColumn": 25
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example: kmod_module_get_path"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modinfo.c"
+                          },
+                          "region": {
+                            "startLine": 166,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Check for NULL"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "С точки зрения ОО не находится в одном виртуальном пространстве с ОО ни в один момент времени. Так же стоит отметить, что возвращаемые значения `kmod_module_get_path` становится равным NULL по достижению следующих условий: `mod=NULL`, что отсекается проверками выше внутри целевой функции; mod-\u003epath == NULL при установленном флаге mod-\u003einit.dep (в рассматриваемом случае объект создаётся через kmod_module_new_from_path(), поэтому mod-\u003epath уже инициализирован, и ни одно из условий возврата NULL недостижимо) ",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-07-16T15:53:12.128931Z"
+              }
+            ],
+            "details": "ef5b26ee6991e68c142050efc7c97d33307b286b",
+            "invariant": "w1zPyAVlfyvHzKvW31WSxg",
+            "lang": "CXX",
+            "mtid": "SvEng.ND.21",
+            "origFunc": "depmod_module_add",
+            "review_ts": "2026-07-16T15:53:11Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "DEREF_OF_NULL.RET.STAT"
+          }
+        },
+        {
+          "ruleId": "CSA.CXX.INTEGER_OVERFLOW/CSA.INTEGER_OVERFLOW.2",
+          "ruleIndex": 1,
+          "kind": "notApplicable",
+          "level": "warning",
+          "message": {
+            "text": "Possible integer overflow: left operand is tainted. An integer overflow may occur due to arithmetic operation (addition) between values { [0, 18446744073709551615] } and '1', where the first value comes from the expression 'cwdlen + 1 + plen'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/shared/util.c",
+                  "index": 7
+                },
+                "region": {
+                  "startLine": 391,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "char * path_make_absolute_cwd(const char *)",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "6DMgynyIzQ2qYIzlgHChSw"
+          },
+          "partialFingerprints": {
+            "details": "6e31e1c812f9069b437c82661d8574dcb4c53a59"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": ""
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 391,
+                            "startColumn": 19
+                          }
+                        },
+                        "message": {
+                          "text": "Possible integer overflow: left operand is tainted. An integer overflow may occur due to arithmetic operation (addition) between values { [0, 18446744073709551615] } and '1', where the first value comes from the expression 'cwdlen + 1 + plen'"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 388,
+                            "startColumn": 11
+                          }
+                        },
+                        "message": {
+                          "text": "The tainted value appears"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 384,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Taking false branch"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 384,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Assuming 'cwd' is non-null"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 380,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Taking false branch"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": ""
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Unknown",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "cwdlen и plen определяются как strlen от путей в файловой системе, т е ограничены сверху PATH_MAX = 4096, из-за чего целочисленное переполнение недостижимо",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T12:35:15.537989Z"
+              }
+            ],
+            "details": "6e31e1c812f9069b437c82661d8574dcb4c53a59",
+            "invariant": "6DMgynyIzQ2qYIzlgHChSw",
+            "lang": "CXX",
+            "mtid": "CSA.INTEGER_OVERFLOW.2",
+            "origFunc": "path_make_absolute_cwd",
+            "review_ts": "2026-03-17T12:34:28Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "CSA",
+            "warnClass": "INTEGER_OVERFLOW"
+          }
+        },
+        {
+          "ruleId": "CSA.CXX.INVARIANT_RESULT/CSA.INVARIANT_RESULT.1",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Expression 'frame_size \u003e SIZE_MAX' is always false , which may be caused by a logical error: 'frame_size' has a type 'unsigned long long' with minimum value '0' and a maximum value '18446744073709551615'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file-zstd.c",
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 88,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "int kmod_file_load_zstd(struct kmod_file *)",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "cbqnlLJTqqU0Ov25CBEP5A"
+          },
+          "partialFingerprints": {
+            "details": "0927940b48c8a5cd23b771af850f40f162393dd6"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": ""
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 88,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Range"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": ""
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Остаточная проверка в коде для сохранения архитектурной переносимости. Срабатывание можно считать как NA",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-07-16T15:40:23.290741Z"
+              }
+            ],
+            "details": "0927940b48c8a5cd23b771af850f40f162393dd6",
+            "invariant": "cbqnlLJTqqU0Ov25CBEP5A",
+            "lang": "CXX",
+            "mtid": "CSA.INVARIANT_RESULT.1",
+            "origFunc": "kmod_file_load_zstd",
+            "review_ts": "2026-07-16T15:40:21Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "CSA",
+            "warnClass": "INVARIANT_RESULT"
+          }
+        },
+        {
+          "ruleId": "CSA.CXX.INVARIANT_RESULT/CSA.INVARIANT_RESULT.1",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Expression '(uintmax_t)file-\u003esize \u003e SIZE_MAX' is always false , which may be caused by a logical error: '(uintmax_t)file-\u003esize' has a type 'uintmax_t' with minimum value '0' and a maximum value '18446744073709551615'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file.c",
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 35,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "int load_reg(struct kmod_file *)",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "O/V1SRtaBJvnr/uTIE6zjg"
+          },
+          "partialFingerprints": {
+            "details": "764c600d77a4d5c24fea4b5d04eb8ed23f3ba4b2"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": ""
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file.c"
+                          },
+                          "region": {
+                            "startLine": 35,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Range"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": ""
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Остаточная проверка в коде для сохранения архитектурной переносимости. Срабатывание можно считать как NA",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-07-16T15:40:08.997597Z"
+              }
+            ],
+            "details": "764c600d77a4d5c24fea4b5d04eb8ed23f3ba4b2",
+            "invariant": "O/V1SRtaBJvnr/uTIE6zjg",
+            "lang": "CXX",
+            "mtid": "CSA.INVARIANT_RESULT.1",
+            "origFunc": "load_reg",
+            "review_ts": "2026-07-16T15:40:08Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "CSA",
+            "warnClass": "INVARIANT_RESULT"
+          }
+        },
+        {
+          "ruleId": "CSA.CXX.INVARIANT_RESULT/CSA.INVARIANT_RESULT.1",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Expression '(uintmax_t)st.st_size \u003e SIZE_MAX' is always false , which may be caused by a logical error: '(uintmax_t)st.st_size' has a type 'uintmax_t' with minimum value '0' and a maximum value '18446744073709551615'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file-zstd.c",
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 68,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "int kmod_file_load_zstd(struct kmod_file *)",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "gURyOTV09LWevl52tf3nhg"
+          },
+          "partialFingerprints": {
+            "details": "61fbe10bf114c8a55fb338a089e87b08f877d42a"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": ""
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 68,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Range"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": ""
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Остаточная проверка в коде для сохранения архитектурной переносимости. Срабатывание можно считать как NA",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-07-16T15:40:28.366765Z"
+              }
+            ],
+            "details": "61fbe10bf114c8a55fb338a089e87b08f877d42a",
+            "invariant": "gURyOTV09LWevl52tf3nhg",
+            "lang": "CXX",
+            "mtid": "CSA.INVARIANT_RESULT.1",
+            "origFunc": "kmod_file_load_zstd",
+            "review_ts": "2026-07-16T15:40:26Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "CSA",
+            "warnClass": "INVARIANT_RESULT"
+          }
+        },
+        {
+          "ruleId": "CSA.CXX.INVARIANT_RESULT/CSA.INVARIANT_RESULT.1",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Expression '(uintmax_t)st.st_size \u003e SIZE_MAX' is always false , which may be caused by a logical error: '(uintmax_t)st.st_size' has a type 'uintmax_t' with minimum value '0' and a maximum value '18446744073709551615'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-index.c",
+                  "index": 4
+                },
+                "region": {
+                  "startLine": 776,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "int index_mm_open(const struct kmod_ctx *, const char *, unsigned long long *, struct index_mm **)",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "lDYlEZrrnVccHEwv0a2J0A"
+          },
+          "partialFingerprints": {
+            "details": "61fbe10bf114c8a55fb338a089e87b08f877d42a"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": ""
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-index.c"
+                          },
+                          "region": {
+                            "startLine": 776,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Range"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": ""
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Остаточная проверка в коде для сохранения архитектурной переносимости. Срабатывание можно считать как NA",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-07-16T15:39:25.194469Z"
+              }
+            ],
+            "details": "61fbe10bf114c8a55fb338a089e87b08f877d42a",
+            "invariant": "lDYlEZrrnVccHEwv0a2J0A",
+            "lang": "CXX",
+            "mtid": "CSA.INVARIANT_RESULT.1",
+            "origFunc": "index_mm_open",
+            "review_ts": "2026-07-16T15:33:11Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "CSA",
+            "warnClass": "INVARIANT_RESULT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.MEMORY_LEAK.EX/SvEng.ML.19",
+          "ruleIndex": 3,
+          "kind": "notApplicable",
+          "level": "warning",
+          "message": {
+            "text": "Dynamic memory, referenced by 'versions', is allocated at libkmod-module.c:2025 by calling function 'kmod_elf_get_modversions' and lost at libkmod-module.c:2027."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 2025,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_module_get_versions",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "4Rg11sCHWsSZK5lxk77o8g"
+          },
+          "partialFingerprints": {
+            "details": "08d99e94933a6d771d3fc2fb203cfb8509158aba"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "create"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2025,
+                            "startColumn": 10
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'kmod_elf_get_modversions'"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-elf.c"
+                          },
+                          "region": {
+                            "startLine": 534,
+                            "startColumn": 53
+                          }
+                        },
+                        "message": {
+                          "text": "Definition of 'kmod_elf_get_modversions'"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-elf.c"
+                          },
+                          "region": {
+                            "startLine": 561,
+                            "startColumn": 15
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'malloc'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "create"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "leaked"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2027,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "leak"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "leaked"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "no free"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-list.c"
+                          },
+                          "region": {
+                            "startLine": 97,
+                            "startColumn": 24
+                          }
+                        },
+                        "message": {
+                          "text": "list == 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-list.c"
+                          },
+                          "region": {
+                            "startLine": 99,
+                            "startColumn": 14
+                          }
+                        },
+                        "message": {
+                          "text": "list == 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 576,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "mod != 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2016,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "list != 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2016,
+                            "startColumn": 18
+                          }
+                        },
+                        "message": {
+                          "text": "mod != 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2019,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "*list == 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2022,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "ret == 0"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 2026,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "0 \u003e count"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "no free"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Во внутренней реализации kmod_elf_get_modversions видно, что для того, чтобы выделилась память под array нужно, чтобы count = size / verlen != 0 (так как size != 0, size % verlen == 0 , таким образом count \u003e= 1 перед malloc). Таким образом данное срабатывание ложное.",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T12:50:32.715068Z"
+              }
+            ],
+            "details": "08d99e94933a6d771d3fc2fb203cfb8509158aba",
+            "invariant": "4Rg11sCHWsSZK5lxk77o8g",
+            "lang": "CXX",
+            "mtid": "SvEng.ML.19",
+            "origFunc": "kmod_module_get_versions",
+            "review_ts": "2026-03-17T12:48:27Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "MEMORY_LEAK.EX"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.NONTERMINATED_STRING/SvEng.NTS.71",
+          "ruleIndex": 4,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Null terminator of string 'key' is rewritten at libkmod-module.c:312. The assignment offset is equal to the string length calculated at libkmod-module.c:304 by calling function 'strlen'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 312,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_module_new_from_alias",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "tzadsweDp9IcOEGAE978cw"
+          },
+          "partialFingerprints": {
+            "details": "94fd56d61b05c4a4ddd308df8c4810d19ccf51b4"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "nnts"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 312,
+                            "startColumn": 15
+                          }
+                        },
+                        "message": {
+                          "text": "access"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "nnts"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "strlen call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 304,
+                            "startColumn": 19
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'strlen'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "strlen call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Critical",
+            "comments": [
+              {
+                "text": "key - локальная переменная функции (массив фиксированного размера на стеке) kmod_module_new_from_alias, которая передается только функции kmod_module_new, которая не использует логику нультерминированности key, определяя параметры строки из параметров, на основе которой она и сформировалась в исходной функции",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-02-24T08:49:14.380684Z"
+              }
+            ],
+            "details": "94fd56d61b05c4a4ddd308df8c4810d19ccf51b4",
+            "invariant": "tzadsweDp9IcOEGAE978cw",
+            "lang": "CXX",
+            "mtid": "SvEng.NTS.71",
+            "origFunc": "kmod_module_new_from_alias",
+            "review_ts": "2026-02-24T08:47:06Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "NONTERMINATED_STRING"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.NONTERMINATED_STRING.STYLE/SvEng.NTS.57",
+          "ruleIndex": 5,
+          "kind": "notApplicable",
+          "level": "error",
+          "message": {
+            "text": "Copying from string 'name' to '\u0026key[0]' without null termination at libkmod-module.c:310. The length of the source string is calculated with the call of 'strlen' function at libkmod-module.c:304."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 310,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_module_new_from_alias",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "04VoNcpFMGARtVCdOIqabQ"
+          },
+          "partialFingerprints": {
+            "details": "00915d03af4eb8c5d4c92d5e7847f82e56728060"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "nnts"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 310,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'memcpy'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "nnts"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "strlen call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 304,
+                            "startColumn": 19
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'strlen'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "strlen call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Critical",
+            "comments": [
+              {
+                "text": "key - локальная переменная функции (массив фиксированного размера на стеке) kmod_module_new_from_alias, которая передается только функции kmod_module_new, которая не использует логику нультерминированности key, определяя параметры строки из параметров, на основе которой она и сформировалась в исходной функции. Так же следующей же строкой в положение предполагаемого статическим анализатором нуль-терминатор записывается рядом alias, составляя единую структуру key",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-02-24T08:52:04.042824Z"
+              }
+            ],
+            "details": "00915d03af4eb8c5d4c92d5e7847f82e56728060",
+            "invariant": "04VoNcpFMGARtVCdOIqabQ",
+            "lang": "CXX",
+            "mtid": "SvEng.NTS.57",
+            "origFunc": "kmod_module_new_from_alias",
+            "review_ts": "2026-02-24T08:51:06Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "NONTERMINATED_STRING.STYLE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.OVERFLOW_AFTER_CHECK.EX/SvEng.BO.3",
+          "ruleIndex": 6,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Accessing an element of array 'buf' of size 4096 at util.c:90 can lead to a buffer overflow, since the index 'i' can have an out of range value 4096, as indicated by a preceding conditional expression at util.c:73."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/shared/util.c",
+                  "index": 7
+                },
+                "region": {
+                  "startLine": 90,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "alias_normalize",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "OoAHWqLxBtkfhTBnI9aWig"
+          },
+          "partialFingerprints": {
+            "details": "afd3da41665a7843694fb5e1147bb6b3aff6664f"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "overflow"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 90,
+                            "startColumn": 11
+                          }
+                        },
+                        "message": {
+                          "text": "Overflow"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "overflow"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "check: Variable 'i' may be less than 4095 (may be equal to [(4095 - 1)])"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 73,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Variable 'i' may be less than 4095 (may be equal to [(4095 - 1)])"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 84,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "(Add: i + 1) \u003e= 4095"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 84,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "(Add: i + 1) \u003e= 4096"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 82,
+                            "startColumn": 4
+                          }
+                        },
+                        "message": {
+                          "text": "Assign of 'i'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "check: Variable 'i' may be less than 4095 (may be equal to [(4095 - 1)])"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "declaration"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/shared/util.c"
+                          },
+                          "region": {
+                            "startLine": 69,
+                            "startColumn": 1
+                          }
+                        },
+                        "message": {
+                          "text": "Pointer 'buf' is declared as array with size 4096"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "declaration"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Critical",
+            "comments": [
+              {
+                "text": "Вызов данной функции встречается в 4 местах: внутри тестовой функции testsuite/test-util.c, где все передаваемые aliases являются \u003c4096 null-terminated си строками; tools/depmod.c функция output_builin_alias_bin, в которой и alias и buf -- массивы на стеке размером PATH_MAX с ограничением aliases нультерминирующим символом; tools/depmod.c функция output_aliases_bin value получается из структуры depmod-\u003emodules, которая является обработчиком уже загруженным модулей и фактически накладывает ограничения в виде PATH_MAX и ограниченность null-terminated; libkmod/libkmod-module.c функция kmod_module_new_from_lookup формирующая список given_alias на основе системной информации, что накладвает соответствующие ограничения PATH_MAX и null-termintaed\nТаким образом в каждой из ветви исполнения вызова этой функции вариант переполнения является недостижимым для ОО",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T12:01:32.939448Z"
+              }
+            ],
+            "details": "afd3da41665a7843694fb5e1147bb6b3aff6664f",
+            "invariant": "OoAHWqLxBtkfhTBnI9aWig",
+            "lang": "CXX",
+            "mtid": "SvEng.BO.3",
+            "origFunc": "alias_normalize",
+            "review_ts": "2026-03-17T11:51:57Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "OVERFLOW_AFTER_CHECK.EX"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.OVERFLOW_AFTER_CHECK.EX/SvEng.BO.3",
+          "ruleIndex": 6,
+          "kind": "notApplicable",
+          "level": "error",
+          "message": {
+            "text": "Accessing an element of array 'node-\u003echildren' of size 128 at depmod.c:354 can lead to a buffer overflow, since the index 'i' can have an out of range value 128, as indicated by a preceding conditional expression at depmod.c:347."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 354,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "index_calculate_size",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "3zC+xzm1Ib84rEqr0RTgUg"
+          },
+          "partialFingerprints": {
+            "details": "e71d0a6272c40f541bfd0d8ed34ee993dde80fd0"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "overflow"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 354,
+                            "startColumn": 31
+                          }
+                        },
+                        "message": {
+                          "text": "Overflow"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "overflow"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "check: Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 347,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 353,
+                            "startColumn": 43
+                          }
+                        },
+                        "message": {
+                          "text": "(Add: i + 1) \u003e= 128"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "check: Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "declaration"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 354,
+                            "startColumn": 37
+                          }
+                        },
+                        "message": {
+                          "text": "Shift"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "declaration"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Critical",
+            "comments": [
+              {
+                "text": "Индекс i используется для доступа к массиву node-\u003echildren, размер которого равен INDEX_CHILDMAX = 128. Переменная i изменяется от 0 до child_count, где child_count = node-\u003elast. Поскольку node-\u003efirst и node-\u003elast имеют тип unsigned char, их значения лежат в диапазоне 0–127. Максимальное значение i равно node-\u003elast, которое не превышает 127. Таким образом, индекс всегда находится в допустимых пределах (0–127).",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T12:04:01.175902Z"
+              }
+            ],
+            "details": "e71d0a6272c40f541bfd0d8ed34ee993dde80fd0",
+            "invariant": "3zC+xzm1Ib84rEqr0RTgUg",
+            "lang": "CXX",
+            "mtid": "SvEng.BO.3",
+            "origFunc": "index_calculate_size",
+            "review_ts": "2026-03-17T12:02:13Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "OVERFLOW_AFTER_CHECK.EX"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.OVERFLOW_AFTER_CHECK.EX/SvEng.BO.3",
+          "ruleIndex": 6,
+          "kind": "notApplicable",
+          "level": "error",
+          "message": {
+            "text": "Accessing an element of array 'node-\u003echildren' of size 128 at depmod.c:399 can lead to a buffer overflow, since the index 'node-\u003efirst + i' can have an out of range value 128, as indicated by a preceding conditional expression at depmod.c:390."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 399,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "index_write__node",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "K1KleegVZnPwDysftaq3kA"
+          },
+          "partialFingerprints": {
+            "details": "fa3ae8eea4a9c2e79b5333816e7f6527f16a5fe0"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "overflow"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 399,
+                            "startColumn": 12
+                          }
+                        },
+                        "message": {
+                          "text": "Overflow"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "overflow"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "check: Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 390,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 396,
+                            "startColumn": 33
+                          }
+                        },
+                        "message": {
+                          "text": "(Add: i + 1) \u003e= 1"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 399,
+                            "startColumn": 39
+                          }
+                        },
+                        "message": {
+                          "text": "(Add: node-\u003efirst + i) \u003e= 128"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "check: Variable 'node-\u003efirst' may be less than 128 (may be equal to [(128 - 1)])"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "declaration"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 399,
+                            "startColumn": 18
+                          }
+                        },
+                        "message": {
+                          "text": "Shift"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "declaration"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "High",
+            "checker_severity": "Critical",
+            "comments": [
+              {
+                "text": "Индекс node-\u003efirst + i используется для доступа к массиву node-\u003echildren, размер которого равен INDEX_CHILDMAX = 128. Переменная i изменяется от 0 до child_count - 1, где child_count = node-\u003elast - node-\u003efirst + 1. Поскольку node-\u003efirst и node-\u003elast имеют тип unsigned char, их значения лежат в диапазоне 0–127. Максимальное значение node-\u003efirst + i равно node-\u003elast, которое не превышает 127. Таким образом, индекс всегда находится в допустимых пределах (0–127).",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-02-24T09:11:22.116293Z"
+              }
+            ],
+            "details": "fa3ae8eea4a9c2e79b5333816e7f6527f16a5fe0",
+            "invariant": "K1KleegVZnPwDysftaq3kA",
+            "lang": "CXX",
+            "mtid": "SvEng.BO.3",
+            "origFunc": "index_write__node",
+            "review_ts": "2026-02-24T09:10:56Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "OVERFLOW_AFTER_CHECK.EX"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.PROC_USE.VULNERABLE/SvEng.L.1",
+          "ruleIndex": 7,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Use of vulnerable function 'strcpy' at depmod.c:618. This function is unsafe, use strncpy instead."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 618,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "cfg_external_add",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "OgcSDG+BOClxi5EUEL6J/A"
+          },
+          "partialFingerprints": {
+            "details": "b043c5a63bf9d432c816f2cb421c907fe912bf16"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 618,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "High",
+            "checker_severity": "Minor",
+            "details": "b043c5a63bf9d432c816f2cb421c907fe912bf16",
+            "invariant": "OgcSDG+BOClxi5EUEL6J/A",
+            "lang": "CXX",
+            "mtid": "SvEng.L.1",
+            "origFunc": "cfg_external_add",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "PROC_USE.VULNERABLE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.PROC_USE.VULNERABLE/SvEng.L.1",
+          "ruleIndex": 7,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Use of vulnerable function 'strcpy' at depmod.c:1813. This function is unsafe, use strncpy instead."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 1813,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "depmod_report_one_cycle",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "Xm6JDUwUmBDAETg1gGIHdQ"
+          },
+          "partialFingerprints": {
+            "details": "b043c5a63bf9d432c816f2cb421c907fe912bf16"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1813,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1818,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "High",
+            "checker_severity": "Minor",
+            "details": "b043c5a63bf9d432c816f2cb421c907fe912bf16",
+            "invariant": "Xm6JDUwUmBDAETg1gGIHdQ",
+            "lang": "CXX",
+            "mtid": "SvEng.L.1",
+            "origFunc": "depmod_report_one_cycle",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "PROC_USE.VULNERABLE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.PROC_USE.VULNERABLE.GETENV/SvEng.L.1",
+          "ruleIndex": 8,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Use of vulnerable function 'getenv' at modprobe.c:704. System's environment variable can be controlled externally. Please use getenv_s() or analogues (tzplatform_getenv() on tizen) or use secure storage instead of getenv()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/modprobe.c",
+                  "index": 10
+                },
+                "region": {
+                  "startLine": 704,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "env_modprobe_options_append",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "ggse9HEZqi7OTEOyW41Scg"
+          },
+          "partialFingerprints": {
+            "details": "199d7605202d6a24ca04f6b99c135ee7836c3364"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 704,
+                            "startColumn": 20
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Unknown",
+            "checker_severity": "Minor",
+            "details": "199d7605202d6a24ca04f6b99c135ee7836c3364",
+            "invariant": "ggse9HEZqi7OTEOyW41Scg",
+            "lang": "CXX",
+            "mtid": "SvEng.L.1",
+            "origFunc": "env_modprobe_options_append",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "PROC_USE.VULNERABLE.GETENV"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.PROC_USE.VULNERABLE.GETENV/SvEng.L.1",
+          "ruleIndex": 8,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Use of vulnerable function 'getenv' at modprobe.c:724. System's environment variable can be controlled externally. Please use getenv_s() or analogues (tzplatform_getenv() on tizen) or use secure storage instead of getenv()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/modprobe.c",
+                  "index": 10
+                },
+                "region": {
+                  "startLine": 724,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "prepend_options_from_env",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "ANWOhWLyPIB6GqtdenzXHA"
+          },
+          "partialFingerprints": {
+            "details": "199d7605202d6a24ca04f6b99c135ee7836c3364"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 724,
+                            "startColumn": 24
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Unknown",
+            "checker_severity": "Minor",
+            "details": "199d7605202d6a24ca04f6b99c135ee7836c3364",
+            "invariant": "ANWOhWLyPIB6GqtdenzXHA",
+            "lang": "CXX",
+            "mtid": "SvEng.L.1",
+            "origFunc": "prepend_options_from_env",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "PROC_USE.VULNERABLE.GETENV"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.PROC_USE.VULNERABLE.SSCANF/SvEng.L.1",
+          "ruleIndex": 9,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Use of vulnerable function 'sscanf' at static-nodes.c:261. This function is unsafe."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/static-nodes.c",
+                  "index": 12
+                },
+                "region": {
+                  "startLine": 261,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "do_static_nodes",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "j67TSv5hmZM+KkGwNGicSw"
+          },
+          "partialFingerprints": {
+            "details": "69f767324c6075a67a2c4fbec28c9b82048e1fe5"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/static-nodes.c"
+                          },
+                          "region": {
+                            "startLine": 261,
+                            "startColumn": 4
+                          }
+                        },
+                        "message": {
+                          "text": "function call"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Использование здесь вместе с сопутствующими ограничениями buf (PATH_MAX) и таким же ограничением остальных аргументов + дальнейшая проверка валидны.",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T13:19:37.659522Z"
+              }
+            ],
+            "details": "69f767324c6075a67a2c4fbec28c9b82048e1fe5",
+            "invariant": "j67TSv5hmZM+KkGwNGicSw",
+            "lang": "CXX",
+            "mtid": "SvEng.L.1",
+            "origFunc": "do_static_nodes",
+            "review_ts": "2026-03-17T13:18:42Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "Won't fix",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "PROC_USE.VULNERABLE.SSCANF"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'setenv', called at modprobe.c:351, is not checked. The return value contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/modprobe.c",
+                  "index": 10
+                },
+                "region": {
+                  "startLine": 351,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "command_do",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "EJvC9Yx0FuKXk8pdxP98Ww"
+          },
+          "partialFingerprints": {
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 351,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'setenv'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae",
+            "invariant": "EJvC9Yx0FuKXk8pdxP98Ww",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.16",
+            "origFunc": "command_do",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'setenv', called at modprobe.c:708, is not checked. The return value contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/modprobe.c",
+                  "index": 10
+                },
+                "region": {
+                  "startLine": 708,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "env_modprobe_options_append",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "oJmDRxKFTOGFMJzqRxRTPA"
+          },
+          "partialFingerprints": {
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 708,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'setenv'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae",
+            "invariant": "oJmDRxKFTOGFMJzqRxRTPA",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.16",
+            "origFunc": "env_modprobe_options_append",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'setenv', called at libkmod-module.c:784, is not checked. The return value contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 784,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "command_do",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "rTAdHppA/XB4Mi65WDrvwA"
+          },
+          "partialFingerprints": {
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 784,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'setenv'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "b174b2ab087f8b68aff93bb13cab1278f7b7deae",
+            "invariant": "rTAdHppA/XB4Mi65WDrvwA",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.16",
+            "origFunc": "command_do",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'unsetenv', called at modprobe.c:353, is not checked. The return value contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/modprobe.c",
+                  "index": 10
+                },
+                "region": {
+                  "startLine": 353,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "command_do",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "NALO5xXrb/SQZHt9uOC8Nw"
+          },
+          "partialFingerprints": {
+            "details": "c2a3eeec3feef865782417bef904f2cb178860de"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/modprobe.c"
+                          },
+                          "region": {
+                            "startLine": 353,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'unsetenv'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "c2a3eeec3feef865782417bef904f2cb178860de",
+            "invariant": "NALO5xXrb/SQZHt9uOC8Nw",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.16",
+            "origFunc": "command_do",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.16",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'unsetenv', called at libkmod-module.c:786, is not checked. The return value contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 786,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "command_do",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "360gTE6acymfScixizdjzA"
+          },
+          "partialFingerprints": {
+            "details": "c2a3eeec3feef865782417bef904f2cb178860de"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 786,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'unsetenv'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "c2a3eeec3feef865782417bef904f2cb178860de",
+            "invariant": "360gTE6acymfScixizdjzA",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.16",
+            "origFunc": "command_do",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.LIB.STRICT/SvEng.UNC.19",
+          "ruleIndex": 11,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Return value of function 'cfg_files_list', called at depmod.c:903, is not checked. The return value is obtained from function 'stat' and contains an error code or the result of read/write API call and so forth. Ignoring it may lead to missing important errors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/depmod.c",
+                  "index": 8
+                },
+                "region": {
+                  "startLine": 903,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "cfg_load",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "PjN+k8t+74GRxLmp5RgS8g"
+          },
+          "partialFingerprints": {
+            "details": "34032927e7cb30b9bfbc896b010b7fd1d49d3913"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 903,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'cfg_files_list'"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 858,
+                            "startColumn": 46
+                          }
+                        },
+                        "message": {
+                          "text": "Definition of 'cfg_files_list'"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 865,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "Call of 'stat64'"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "VeryHigh",
+            "checker_severity": "Minor",
+            "details": "34032927e7cb30b9bfbc896b010b7fd1d49d3913",
+            "invariant": "PjN+k8t+74GRxLmp5RgS8g",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.19",
+            "origFunc": "cfg_load",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.LIB.STRICT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.STAT/SvEng.UNC.20",
+          "ruleIndex": 12,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Return value of function 'strbuf_pushchar', called at rmmod.c:72, is not checked, but it is usually checked for this function (17/18)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/rmmod.c",
+                  "index": 11
+                },
+                "region": {
+                  "startLine": 72,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "check_module_inuse",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "3I04q4kvqfO6CYnjVKIYVg"
+          },
+          "partialFingerprints": {
+            "details": "b58916db30323b54758ecbe1b18329fb32233159"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/rmmod.c"
+                          },
+                          "region": {
+                            "startLine": 72,
+                            "startColumn": 4
+                          }
+                        },
+                        "message": {
+                          "text": "strbuf_pushchar"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-builtin.c"
+                          },
+                          "region": {
+                            "startLine": 101,
+                            "startColumn": 43
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-index.c"
+                          },
+                          "region": {
+                            "startLine": 419,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1344,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1807,
+                            "startColumn": 8
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 2175,
+                            "startColumn": 39
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "High",
+            "checker_severity": "Normal",
+            "details": "b58916db30323b54758ecbe1b18329fb32233159",
+            "invariant": "3I04q4kvqfO6CYnjVKIYVg",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.20",
+            "origFunc": "check_module_inuse",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.STAT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNCHECKED_FUNC_RES.STAT/SvEng.UNC.20",
+          "ruleIndex": 12,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Return value of function 'strbuf_pushchars', called at rmmod.c:73, is not checked, but it is usually checked for this function (9/11)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/tools/rmmod.c",
+                  "index": 11
+                },
+                "region": {
+                  "startLine": 73,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "check_module_inuse",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "5eDe4BJjC+jB/Jq1NeHCqQ"
+          },
+          "partialFingerprints": {
+            "details": "cee44556d349fd8484d9b17b4dbea8895ed0c8a5"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "function call"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/rmmod.c"
+                          },
+                          "region": {
+                            "startLine": 73,
+                            "startColumn": 4
+                          }
+                        },
+                        "message": {
+                          "text": "strbuf_pushchars"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "function call"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "other example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 2340,
+                            "startColumn": 2
+                          }
+                        },
+                        "message": {
+                          "text": "strbuf_pushchars"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "other example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-builtin.c"
+                          },
+                          "region": {
+                            "startLine": 101,
+                            "startColumn": 8
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-index.c"
+                          },
+                          "region": {
+                            "startLine": 900,
+                            "startColumn": 23
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 1362,
+                            "startColumn": 8
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1815,
+                            "startColumn": 38
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "counter-example"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/tools/depmod.c"
+                          },
+                          "region": {
+                            "startLine": 2175,
+                            "startColumn": 8
+                          }
+                        },
+                        "message": {
+                          "text": "counter-example"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "counter-example"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "High",
+            "checker_severity": "Normal",
+            "details": "cee44556d349fd8484d9b17b4dbea8895ed0c8a5",
+            "invariant": "5eDe4BJjC+jB/Jq1NeHCqQ",
+            "lang": "CXX",
+            "mtid": "SvEng.UNC.20",
+            "origFunc": "check_module_inuse",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNCHECKED_FUNC_RES.STAT"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNREACHABLE_CODE/SvEng.UNR.7",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "This statement in the source code might be unreachable during program execution."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file.c",
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 36,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "load_reg",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "6sjj9jt3wIFw3qR4ClnW/A"
+          },
+          "partialFingerprints": {
+            "details": "90495852636e121b7b7a9d4a566f850d3f0fa737"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "unreachable"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file.c"
+                          },
+                          "region": {
+                            "startLine": 36,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "unreachable"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "unreachable"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "file-\u003esize \u003e -1 ({ANY} \u003e {-1}) is always false"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file.c"
+                          },
+                          "region": {
+                            "startLine": 35,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "file-\u003esize \u003e -1 ({ANY} \u003e {-1}) is always false"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "file-\u003esize \u003e -1 ({ANY} \u003e {-1}) is always false"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Average",
+            "checker_severity": "Normal",
+            "details": "90495852636e121b7b7a9d4a566f850d3f0fa737",
+            "invariant": "6sjj9jt3wIFw3qR4ClnW/A",
+            "lang": "CXX",
+            "mtid": "SvEng.UNR.7",
+            "origFunc": "load_reg",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNREACHABLE_CODE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNREACHABLE_CODE/SvEng.UNR.7",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "This statement in the source code might be unreachable during program execution."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-index.c",
+                  "index": 4
+                },
+                "region": {
+                  "startLine": 777,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "index_mm_open",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "4vAFx+pqQ5MZgSCeQfIl+g"
+          },
+          "partialFingerprints": {
+            "details": "c28fe290190a0e06f22c8f1f21db1e39c59d9bbc"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "unreachable"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-index.c"
+                          },
+                          "region": {
+                            "startLine": 777,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "unreachable"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "unreachable"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-index.c"
+                          },
+                          "region": {
+                            "startLine": 776,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Average",
+            "checker_severity": "Normal",
+            "details": "c28fe290190a0e06f22c8f1f21db1e39c59d9bbc",
+            "invariant": "4vAFx+pqQ5MZgSCeQfIl+g",
+            "lang": "CXX",
+            "mtid": "SvEng.UNR.7",
+            "origFunc": "index_mm_open",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNREACHABLE_CODE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNREACHABLE_CODE/SvEng.UNR.7",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "This statement in the source code might be unreachable during program execution."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file-zstd.c",
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 69,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_file_load_zstd",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "S6FpwOFqHa1OGrJqF5SdCw"
+          },
+          "partialFingerprints": {
+            "details": "ff829e229532a1ea14e3e9b0e6685c74ed81ce16"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "unreachable"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 69,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "unreachable"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "unreachable"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 68,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "st.st_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Average",
+            "checker_severity": "Normal",
+            "details": "ff829e229532a1ea14e3e9b0e6685c74ed81ce16",
+            "invariant": "S6FpwOFqHa1OGrJqF5SdCw",
+            "lang": "CXX",
+            "mtid": "SvEng.UNR.7",
+            "origFunc": "kmod_file_load_zstd",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNREACHABLE_CODE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNREACHABLE_CODE/SvEng.UNR.7",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "This statement in the source code might be unreachable during program execution."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-file-zstd.c",
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 89,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_file_load_zstd",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "O/hinqOZrO6R13LPSNBOtw"
+          },
+          "partialFingerprints": {
+            "details": "ff829e229532a1ea14e3e9b0e6685c74ed81ce16"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "unreachable"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 89,
+                            "startColumn": 7
+                          }
+                        },
+                        "message": {
+                          "text": "unreachable"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "unreachable"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "frame_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-file-zstd.c"
+                          },
+                          "region": {
+                            "startLine": 88,
+                            "startColumn": 6
+                          }
+                        },
+                        "message": {
+                          "text": "frame_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "frame_size \u003e -1 ({ANY} \u003e {-1}) is always false"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Average",
+            "checker_severity": "Normal",
+            "details": "ff829e229532a1ea14e3e9b0e6685c74ed81ce16",
+            "invariant": "O/hinqOZrO6R13LPSNBOtw",
+            "lang": "CXX",
+            "mtid": "SvEng.UNR.7",
+            "origFunc": "kmod_file_load_zstd",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNREACHABLE_CODE"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.UNREACHABLE_CODE.ENUM/SvEng.UNR.7",
+          "ruleIndex": 14,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "This statement in the source code might be unreachable during program execution."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-module.c",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 1411,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "kmod_module_initstate_str",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "c/4bSHIr1y8vnBxvp6L2/g"
+          },
+          "partialFingerprints": {
+            "details": "90495852636e121b7b7a9d4a566f850d3f0fa737"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "unreachable"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1411,
+                            "startColumn": 3
+                          }
+                        },
+                        "message": {
+                          "text": "unreachable"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "unreachable"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "[enum] All possible enum items were listed in the switch instruction so the 'default' label is unreachable."
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-module.c"
+                          },
+                          "region": {
+                            "startLine": 1408,
+                            "startColumn": 1
+                          }
+                        },
+                        "message": {
+                          "text": "[enum] All possible enum items were listed in the switch instruction so the 'default' label is unreachable."
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "[enum] All possible enum items were listed in the switch instruction so the 'default' label is unreachable."
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "checker_reliability": "Unknown",
+            "checker_severity": "Normal",
+            "details": "90495852636e121b7b7a9d4a566f850d3f0fa737",
+            "invariant": "c/4bSHIr1y8vnBxvp6L2/g",
+            "lang": "CXX",
+            "mtid": "SvEng.UNR.7",
+            "origFunc": "kmod_module_initstate_str",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "UNREACHABLE_CODE.ENUM"
+          }
+        },
+        {
+          "ruleId": "SvEng.CXX.VARIABLE_IS_NOT_ARRAY/SvEng.BO.44",
+          "ruleIndex": 15,
+          "kind": "notApplicable",
+          "level": "warning",
+          "message": {
+            "text": "Using an address of local variable '\u0026ret' in a pointer arithmetic operation to 8 bytes at libkmod-elf.c:154."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/.build/libkmod/libkmod-elf.c",
+                  "index": 1
+                },
+                "region": {
+                  "startLine": 154,
+                  "sourceLanguage": "CXX"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "elf_get_uint",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "invariant": "r14Y3YhEyGrtzMl38x4akQ"
+          },
+          "partialFingerprints": {
+            "details": "5a6a9fcbdb5918a5539cb2b225a6d948a910ca17"
+          },
+          "codeFlows": [
+            {
+              "message": {
+                "text": "shift"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-elf.c"
+                          },
+                          "region": {
+                            "startLine": 154,
+                            "startColumn": 23
+                          }
+                        },
+                        "message": {
+                          "text": "shift"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "shift"
+                  }
+                }
+              ]
+            },
+            {
+              "message": {
+                "text": "allocation"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "/.build/libkmod/libkmod-elf.c"
+                          },
+                          "region": {
+                            "startLine": 147,
+                            "startColumn": 1
+                          }
+                        },
+                        "message": {
+                          "text": "allocation"
+                        }
+                      }
+                    }
+                  ],
+                  "message": {
+                    "text": "allocation"
+                  }
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "action": "Undecided",
+            "checker_reliability": "Average",
+            "checker_severity": "Major",
+            "comments": [
+              {
+                "text": "Это не массив, но 64 битный uint,  который используется для копирования uint'ов в возвращаемую переменную.",
+                "createdBy": "p.gubanov",
+                "createTs": "2026-03-17T13:13:47.600136Z"
+              }
+            ],
+            "details": "5a6a9fcbdb5918a5539cb2b225a6d948a910ca17",
+            "invariant": "r14Y3YhEyGrtzMl38x4akQ",
+            "lang": "CXX",
+            "mtid": "SvEng.BO.44",
+            "origFunc": "elf_get_uint",
+            "review_ts": "2026-03-17T13:12:58Z",
+            "reviewed_by": "p.gubanov",
+            "severity": "Unspecified",
+            "status": "False Positive",
+            "tags": null,
+            "tool": "SvEng",
+            "warnClass": "VARIABLE_IS_NOT_ARRAY"
+          }
+        }
+      ]
+    }
+  ],
+  "properties": {
+    "artifacts_count": 0,
+    "branch_id": "0ed4305b-efb7-4765-aa07-412c4966dad9",
+    "branch_name": "master",
+    "checkers_config_id": "703660ac-f807-4958-bcdc-0eb7a482dc65",
+    "checkers_config_name": "Svace version 4.x",
+    "checkers_config_version": "Svace version 4.0.250415 (git rev 98026ff6db99e5456837456346784f5a868f7e6c 2025-04-16 10:53:24 +0300)",
+    "project_id": "3ebf91b3-4d67-426f-ad6c-a2b5be76dbb5",
+    "project_name": "kmod",
+    "snapshot_id": "9e5d0f81-ff1c-47cb-ae17-ab5623a4499e",
+    "snapshot_name": "kmod-git-master-326b32c",
+    "warnings_count": 31
+  }
+}
