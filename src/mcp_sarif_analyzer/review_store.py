@@ -106,7 +106,7 @@ def export_sarif(store, original_data, source_key):
 
                     comments_list = props.setdefault("comments", [])
                     comments_list.append({
-                        "text": f"[LLM Вердикт: {rec['verdict']}]: {rec['text']}",
+                        "text": f"**Вердикт: {rec['verdict']}**\n\n{rec['text']}",
                         "createdBy": "LLM",
                         "createTs": now_ts
                     })
