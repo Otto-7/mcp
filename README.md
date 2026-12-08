@@ -12,7 +12,7 @@ MCP-сервер для автоматизированной обработки 
 ```bash
 # Клонирование репозитория
 git clone -b develop https://github.com/Otto-7/mcp.git
-cd MCP-security-server
+cd mcp
 
 # Создание окружения в папке с кодом
 python -m venv .venv
