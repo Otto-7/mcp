@@ -66,7 +66,7 @@ graph LR
     Host -->|"MCP (stdio):<br/>tools, prompt"| Server
     Server --> Core
     
-    SARIF -->|"чтение (load_sarif)"| Core
+    SARIF <--|"чтение (load_sarif)"| Core
     
     Core <-->|"чтение / дозапись"| Verdicts
     
