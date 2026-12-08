@@ -10,10 +10,14 @@ _findings = None
 _rules = None
 _store = None # словарь вердиктов LLM
 
+
 def _load_data():
     global _findings, _rules, _store
 
     if _findings is None:
+        if not config.SARIF_PATH:
+            raise ValueError("Файл SARIF не выбран! Передайте путь через флаг --sarif при запуске сервера.")
+
         findings_list, rules = load_and_parse(config.SARIF_PATH)
         findings_list = normalize_severity(findings_list, rules)
         findings_list = deduplicate(findings_list)
