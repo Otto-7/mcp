@@ -1,10 +1,14 @@
 import json
 from config import  ALLOWED_VERDICTS, REPORTS_DIR, REVIEWS_DIR
 from datetime import datetime, timezone
-import os
 import sys
 
-
+MARKER_STATUS = "Unclear"
+VERDICT_TO_SEVERITY = {
+    "P0": "Critical",
+    "P1": "Major",
+    "P2": "Minor"
+}
 def load(source_key: str) -> dict:
     path = REVIEWS_DIR / f"{source_key}.jsonl"
     if not path.exists():
@@ -83,47 +87,38 @@ def save(store, records, findings, source_key):
 
 
 def export_sarif(store, original_data, source_key):
-    for run in original_data.get("runs", []):
-        for result in run.get("results", []):
-            fid = (result.get("fingerprints") or {}).get("invariant")
-            if fid and fid in store:
-                rec = store[fid]
-
-                props = result.setdefault("properties", {})
-                now_ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-                if not props.get("status") or props.get("status") == "Undecided":
-
-                    props["status"] = MARKER_STATUS
-
-                    sev = VERDICT_TO_SEVERITY.get(rec["verdict"]) # svacer должен разблокировать это поле после выставления unclear
-                    if sev:
-                        props["severity"] = sev
-
-                comments_list = props.setdefault("comments", [])
-                comments_list.append({
-                    "text": f"[LLM Вердикт: {rec['verdict']}]: {rec['text']}",
-                    "createdBy": "LLM",
-                    "createTs": now_ts
-                })
-    out_path = REPORTS_DIR / f"{source_key}_reviewed.sarif"
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = out_path.with_suffix('.sarif.tmp')
     try:
-        with tmp_path.open("w", encoding="utf-8") as f:
-            json.dump(original_data, f, ensure_ascii=False, indent=2)
-            f.flush()
-            os.fsync(f.fileno())
-        os.replace(tmp_path, out_path)
-    finally:
-        if tmp_path.exists():
-            tmp_path.unlink()
-    return {"path": str(out_path), "count": len(store)}
+        for run in original_data.get("runs", []):
+            for result in run.get("results", []):
+                fid = (result.get("fingerprints") or {}).get("invariant")
+                if fid and fid in store:
+                    rec = store[fid]
 
+                    props = result.setdefault("properties", {})
+                    now_ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-MARKER_STATUS = "Unclear"
-VERDICT_TO_SEVERITY = {
-    "P0": "Critical",
-    "P1": "Major",
-    "P2": "Minor"
-}
+                    if not props.get("status"):
+                        props["status"] = MARKER_STATUS
+                        props["action"] = "Undecided"
+                        sev = VERDICT_TO_SEVERITY.get(rec["verdict"])
+                        if sev:
+                            props["severity"] = sev
+
+                    comments_list = props.setdefault("comments", [])
+                    comments_list.append({
+                        "text": f"[LLM Вердикт: {rec['verdict']}]: {rec['text']}",
+                        "createdBy": "LLM",
+                        "createTs": now_ts
+                    })
+
+        output_path = REPORTS_DIR / f"{source_key}_reviewed.sarif"
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(original_data, f, indent=2, ensure_ascii=False)
+
+        return {"path": str(output_path.resolve()), "count": len(store)}
+
+    except Exception as e:
+        return {"error": str(e)}
+
