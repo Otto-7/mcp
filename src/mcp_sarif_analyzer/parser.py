@@ -10,7 +10,7 @@ class SarifError(Exception):
 
 def load_sarif(path):
     try:
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8-sig")
         data = json.loads(text)
     except FileNotFoundError:
         raise SarifError(f"Файл не найден: {path}")
