@@ -350,6 +350,30 @@ if 'A' in json:
 ## Группировка
 [Группировка списков](https://labex.io/ru/tutorials/python-how-to-efficiently-group-a-python-list-based-on-a-given-function-417802) – это процесс организации элементов списка в категории на основе определенной характеристики или функции.
 (Понадобится на этапе создания mcp-инструментов) 
+
+До
+
+"properties": {
+  "status": "Undecided",
+  "severity": "Unspecified",
+  "comments": [] // <-- Пусто
+}
+
+После
+
+"properties": {
+  "status": "Unclear",          
+  "severity": "Critical",        
+  "comments": [
+    {
+      "author": "LLM",           // <-- Новый объект
+      "text": "Вердикт: P0..." 
+    }
+  ]
+}
+
+
+
 ## Источники
 - [Спецификация SARIF 2.1.0 — OASIS](https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/sarif-v2.1.0-os.html)
 - [Документация Svacer](https://svacer.ispras.ru/mediawiki/index.php?title=Svacer)
