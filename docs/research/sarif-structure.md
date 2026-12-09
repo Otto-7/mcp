@@ -353,26 +353,28 @@ if 'A' in json:
 
 До
 
+```json
 "properties": {
   "status": "Undecided",
   "severity": "Unspecified",
-  "comments": [] // <-- Пусто
+  "comments": []
 }
-
+```
 После
 
+
+```json
 "properties": {
   "status": "Unclear",          
   "severity": "Critical",        
   "comments": [
     {
-      "author": "LLM",           // <-- Новый объект
+      "author": "LLM",           
       "text": "Вердикт: P0..." 
     }
   ]
 }
-
-
+```
 
 ## Источники
 - [Спецификация SARIF 2.1.0 — OASIS](https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/sarif-v2.1.0-os.html)
