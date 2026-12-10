@@ -56,7 +56,7 @@ graph LR
     classDef db fill:#fff3e0,stroke:#f57c00,stroke-width:2px;
 
     Host["Хост с LLM<br/>(MCP-клиент)"]:::host
-    Server["MCP-сервер<br/>server.py"]:::app
+    Server["MCP-сервер"]:::app
     Core["Фасад<br/>(Модуль обработки)"]:::app
     
     SARIF[("SARIF-файл")]:::db
