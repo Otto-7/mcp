@@ -75,6 +75,7 @@ graph LR
 
 ## Потоки данных
 
+```mermaid
 sequenceDiagram
     participant U as 👤 Пользователь
     participant LLM as 🤖 Нейросеть
@@ -90,6 +91,7 @@ sequenceDiagram
     
     LLM->>MCP: Экспорт итогового SARIF
     MCP-->>U: Отчет готов!
+```
 
 ### Фаза 0. Запуск сценария
 
