@@ -57,20 +57,20 @@ graph LR
 
     Host["Хост с LLM<br/>(MCP-клиент)"]:::host
     Server["MCP-сервер<br/>server.py"]:::app
-    Core["Ядро обработки<br/>core.py"]:::app
+    Core["Фасад<br/>(Модуль обработки)"]:::app
     
-    SARIF[("SARIF-файл<br/>data/input")]:::db
-    Verdicts[("Вердикты LLM<br/>data/reviews/*.jsonl")]:::db
-    Report[("Отчёт<br/>data/reports/*.sarif")]:::db
+    SARIF[("SARIF-файл")]:::db
+    Verdicts[("Вердикты LLM")]:::db
+    Report[("Отчёт")]:::db
 
-    Host <-->|"MCP (stdio):<br/>tools, prompt"| Server
+    Host <-->|"MCP (stdio)"| Server
     Server <--> Core
     
-    Core -->|"чтение (load_sarif)"| SARIF
+    Core -->|"чтение"| SARIF
     
     Core <-->|"чтение / дозапись"| Verdicts
     
-    Core -->|"экспорт:<br/>Input + Reviews"| Report
+    Core -->|"экспорт"| Report
 ```
 
 ## Потоки данных
