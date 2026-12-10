@@ -63,8 +63,8 @@ graph LR
     Verdicts[("Вердикты LLM<br/>data/reviews/*.jsonl")]:::db
     Report[("Отчёт<br/>data/reports/*.sarif")]:::db
 
-    Host -->|"MCP (stdio):<br/>tools, prompt"| Server
-    Server --> Core
+    Host <-->|"MCP (stdio):<br/>tools, prompt"| Server
+    Server <--> Core
     
     Core -->|"чтение (load_sarif)"| SARIF
     
