@@ -55,7 +55,7 @@ graph LR
     classDef app fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
     classDef db fill:#fff3e0,stroke:#f57c00,stroke-width:2px;
 
-    Host["Хост с LLM<br/>(MCP-клиент)"]:::host
+    Host["Хост с LLM"]:::host
     Server["MCP-сервер"]:::app
     Core["Фасад<br/>(Модуль обработки)"]:::app
     
